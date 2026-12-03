@@ -1,0 +1,30 @@
+                                                   The Jenner System              17:50 Thursday, December 3, 2026     1
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                               Dependent Variable: Damage                                               
+
+                                         Number of Observations Read        15
+                                         Number of Observations Used        15
+
+                                                 Analysis of Variance                        
+
+                                                      Sum of      Mean
+                          Source                 DF    Squares     Square   F Value    Pr > F
+                          ---------------  --------  ---------  ---------  --------  --------
+                          Model                   1  841.76636  841.76636    156.89    <.0001
+                          Error                  13   69.75098    5.36546                    
+                          Corrected Total        14  911.51733                               
+
+                               Root MSE             2.31635    R-Square            0.9235
+                               Dependent Mean      26.41333    Adj R-Sq            0.9176
+                               Coeff Var            8.76961
+
+                                                  Parameter Estimates                                   
+
+                                                                                   95% Confidence Limits
+                Variable         DF  Estimate  Standard Error   t Value  Pr > |t|       Lower      Upper
+                ---------  --------  --------  --------------  --------  --------  ----------  ---------
+                Intercept         1  10.27793         1.42028      7.24    <.0001     7.20960   13.34625
+                Distance          1   4.91933         0.39275     12.53    <.0001     4.07085    5.76781
+
