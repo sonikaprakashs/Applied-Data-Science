@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-03T17:51:09.539382Z",
+  "_captured_run_id": "r_5f99b462cea8474b8c8475e800c0bf8e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA WORK.FIRE",
+    "NOTE: PROC REG: processed 1 job(s) in batch"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

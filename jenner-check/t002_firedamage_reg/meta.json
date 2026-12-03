@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_firedamage_reg",
+  "source_file": "FireDamage.sas",
+  "source_blob_sha": "65ee301dc0f10d2eea5159a64b89949183dec410",
+  "source_commit": "f0b602a42c51ff054c12aaae867b0950c5c8f8d0",
+  "notes": "PROC REG of Damage on Distance with /CLB; firedam.dat is not in the repo, so the Infile path was replaced by 15 inline sample rows; Proc Reg step unchanged."
+}

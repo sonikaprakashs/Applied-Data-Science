@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-03T17:51:09.526817Z",
+  "_captured_run_id": "r_2bbd995c8ffc44b7bad6537b340b8b9e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA WORK.DRILL",
+    "NOTE: PROC REG: processed 1 job(s) in batch"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

@@ -1,0 +1,27 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          Data Drill;
+5          Infile datalines;
+6          Input Depth Time;
+7          datalines;
+25         ;
+26
+NOTE: DATA WORK.DRILL
+
+NOTE: Processing inline DATALINES (17 lines)
+
+NOTE: The data set WORK.DRILL has 17 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+27         Proc Reg;
+28         Model Time=Depth /CLB;
+29         run;
+NOTE: PROC REG data=WORK.DRILL
+
+NOTE: PROC REG: processed 1 job(s) in batch
+NOTE: ODS plot written: ./ods_output/reg_diagnostics.svg
+NOTE: ODS plot written: ./ods_output/reg_residuals.svg
+NOTE: ODS plot written: ./ods_output/reg_fitplot.svg

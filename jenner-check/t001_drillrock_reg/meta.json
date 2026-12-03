@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_drillrock_reg",
+  "source_file": "SAS DrillRock.sas",
+  "source_blob_sha": "e1863c389312126531f2b2d8c49758316bf1a0de",
+  "source_commit": "f0b602a42c51ff054c12aaae867b0950c5c8f8d0",
+  "notes": "PROC REG of Time on Depth with /CLB; the Infile path replaced by inline DATALINES holding the repo's drillrock.dat rows (17); Proc Reg step unchanged."
+}
